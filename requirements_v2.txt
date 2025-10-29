@@ -1,0 +1,7 @@
+crewai
+openai
+python-dotenv
+flask
+matplotlib
+pillow
+numpy
